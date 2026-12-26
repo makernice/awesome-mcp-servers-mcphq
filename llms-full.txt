@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 638 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 639 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5385,6 +5385,23 @@ Read-only remote server for searching sourced industry statistics, each with its
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://statorigin.org/mcp
+
+### SuperMacaw
+
+Brand owners can compare partner referrals, sales and commissions on a live paid program with verified tracking and review proposed changes in the dashboard.
+
+- URL: https://supermacaw.com/docs/mcp
+- Language: JavaScript
+- Provider: SuperMacaw
+- Official: yes
+- Tags: partnerships, referrals, commissions, analytics
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/heyalizaid/supermacaw-plugin
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.supermacaw.com/mcp
 
 ### Tectova Runway Records
 
