@@ -7517,6 +7517,33 @@
     ]
   },
   {
+    "name": "ThumblifyAI",
+    "url": "https://thumblifyai.com/agents/mcp-server",
+    "description": "Create and edit YouTube thumbnails from prompts, sketches and reference images, or search for thumbnail ideas by video topic.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "ThumblifyAI",
+    "tags": [
+      "youtube",
+      "thumbnails",
+      "image-generation",
+      "image-editing"
+    ],
+    "official": true,
+    "repository": "https://github.com/heyalizaid/thumblifyai-plugin",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.thumblifyai.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Crispy",
     "url": "https://crispy.sh",
     "description": "Hosted LinkedIn MCP server. Sign in with OAuth, or use a Bearer API key. Search people and companies, read profile and company data, and send and read messages.",
